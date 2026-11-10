@@ -1,0 +1,1 @@
+{"slug":"contact-capture","name":"Contact Capture","version":"1.0.0","blurb":"Tap-or-scan page that captures a new contact's email or phone at live shows and delivers it to CK by email.","repo":"wolfwdavid/ck-contact-capture","live":"https://wolfwdavid.github.io/ck-contact-capture/","data":{"kind":"capture","configured":false,"eventTags":["show","sauna","market"]}}
