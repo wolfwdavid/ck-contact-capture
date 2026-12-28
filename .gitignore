@@ -1,2 +1,8 @@
 .DS_Store
 Thumbs.db
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
